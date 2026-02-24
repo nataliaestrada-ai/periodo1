@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nat</title>
+</head>
+<body>
+    <h1>Formulario de registro</h1>
+    <!--La etiqueta form contiene todas las etiquetas del formulario.
+    action"#" indica que no se enviará a ningun servidor real
+    method="post" indica que los datos se enviarán de forma oculta-->
+    <form action="#" method="post">
+        <fieldset>
+            <legend>Datos personales</legend>
+        <label for="Nombre"> Nombre:</label>
+        <input type="id="Nombre" name="Nombre" required>
+        <br><br>
+
+        <label for="Correo">Email:</label>
+        <input type="email" id="correo" name="correo" required>
+        <br><br>
+
+        <label for="edad">Edad:</label>
+        <input type="number" id="edad" name="edad" min="15" max="60" required>
+        <br><br>
+        </fieldset>
+        <br><br>
+        <fieldset>
+            <legend>Género</legend>
+            <input type="radio" id="f" name="género" value="Femenino">
+            <label for="f">Femenino</label>
+
+            <input type="radio" id="m" name="género" value="Masculino">
+            <label for="m">Masculino</label>
+
+            <input type="radio" id="o" name="género" value="Otro">
+            <label for="o">Otro</label>
+        </fieldset> 
+        <br><br>
+        <fieldset>
+            <legend>Tu opinión es importante para nosotros</legend>
+            <label for="comentarios">Comentarios</label> <br>
+            <textarea name="comentarios" id="comentarios" rows="4" cols="30"></textarea>
+        </fieldset>
+        <br>
+        <br>
+        <button type="submit">Enviar</button>
+        <button type="reset">Limpiar</button>
+    </form>
+</html>
